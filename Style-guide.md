@@ -1,3 +1,6 @@
+##Style Guide
+If you are planning to submit changes/additions to the Hearthstats code, please keep the following style guidelines in mind. It will help keep the site looking uniform and well ordered, while also speeding up code review and limiting the amount of changes that may need to be made for acceptance.
+
 ### Class Colors
 The following colors are the "standardized" colors for WoW classes. Except where otherwise noted, these are the official hex codes for the classes as defined by Blizzard.
 
