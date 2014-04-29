@@ -22,7 +22,7 @@ localhost:3000/api/v2/matches/new?auth_token=secret
 ```
 To create other match types, simply use `"mode":"Arena"` or `"mode":"Casual"`.
 
-*Parameters*
+### Parameters
 
 * **userkey** - required
 * **mode** - Accepts `Arena`, `Casual`, and `Ranked` 
