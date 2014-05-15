@@ -51,7 +51,7 @@ http://localhost:3000/api/v2/decks/show?auth_token=1ksXxGzZLY2jx9SaTWDT
 ## Custom Match Queries
 This will allow developers to retrieve any matches of the user and thus calculate any stats specific to the user.
 
-#### Parameter
+### Parameter
 You can pass in any of these
 ```
 mode: 1, 2, 3
