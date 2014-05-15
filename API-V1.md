@@ -78,3 +78,16 @@ Note that the deck id must belong to the user or an error will occur
 ```
 http://localhost:3000/api/v1/decks/show?userkey=secret
 ```
+
+### Cards
+
+*Show All Cards*
+
+```
+curl http://localhost:3000/api/v1/cards/
+```
+
+*Show Specific Card*
+```
+curl http://localhost:3000/api/v1/cards/:id
+```
