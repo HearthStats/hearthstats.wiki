@@ -47,3 +47,29 @@ localhost:3000/api/v2/arena_runs/new?auth_token=secret
 ```
 http://localhost:3000/api/v2/decks/show?auth_token=1ksXxGzZLY2jx9SaTWDT
 ```
+
+## Custom Match Queries
+This will allow developers to retrieve any matches of the user and thus calculate any stats specific to the user.
+
+#### Parameter
+You can pass in any of these
+```
+mode: 1, 2, 3
+result: 1, 2, 3
+klass: 1, 2, 3, 4, 5, 6, 7, 8, 9
+oppclass: 1, 2, 3, 4, 5, 6, 7, 8, 9
+coin: true, false
+season: [integer]
+```
+
+Mode: [1, Arena], [2, Casual], [3, Ranked]
+Result: [1, Victory], [2, Defeat], [3, Draw]
+Classes are in this order: ["Druid", "Hunter", "Mage", "Paladin", "Priest", "Rogue", "Shaman", "Warlock", "Warrior"]
+
+### Example query:
+```
+http://localhost:3000/api/v2/matches/query?auth_token=secret&mode=2,3&result=2&coin=true
+```
+
+### To Do:
+Support for multiple field still need to be done, this should be completed very soon.
