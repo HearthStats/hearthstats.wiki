@@ -59,7 +59,7 @@ result: 1, 2, 3
 klass: 1, 2, 3, 4, 5, 6, 7, 8, 9
 oppclass: 1, 2, 3, 4, 5, 6, 7, 8, 9
 coin: true, false
-season: [integer]
+season: [integer], 0 for current season
 ```
 
 Mode: [1, Arena], [2, Casual], [3, Ranked]
