@@ -30,7 +30,7 @@ curl -X POST -H "Content-Type: application/json" -d '{"slot":1,"class": "Mage", 
 * **mode** - Accepts `Arena`, `Casual`, and `Ranked` 
 * **class** - The player's class (e.g. "Mage", "Hunter", etc.)
 * **oppclass** - The opponent's class (e.g. "Mage", "Hunter", etc.)
-* **result** - The result of the match - accepts `Victory`, `Defeat`, `Draw`
+* **result** - The result of the match - accepts `Win`, `Loss`, `Draw`
 * **coin** - Whether or not the user had the coin - accepts `true`, `false`
 * **numturns** - The number of turns the user had in the match
 * **duration** - The duration of the match in seconds
