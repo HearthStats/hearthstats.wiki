@@ -79,6 +79,9 @@ Note that the deck id must belong to the user or an error will occur
 http://localhost:3000/api/v1/decks/show?userkey=secret
 ```
 
+*Delete Deck(s)*
+```
+curl -X POST -H "Content-Type: application/json" -d '{"deck_id": [ids]}' http://localhost:3000/api/v1/decks/delete?userkey=secret
 ### Cards
 
 *Show All Cards*
