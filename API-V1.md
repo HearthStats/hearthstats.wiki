@@ -48,7 +48,8 @@ http://localhost:3000/api/v1/arena_runs/show?userkey=secret
 
 *Start Arena Run*
 <pre>
-curl -X POST -H "Content-Type: application/json" -d '{ "klass_id": 2 }' localhost:3000/api/v1/arena_runs/new?userkey=secret
+curl -X POST -H "Content-Type: application/json" -d '{ "klass_id": 2 }' 
+localhost:3000/api/v1/arena_runs/new?userkey=secret
 </pre>
 
 *End Arena Run*
@@ -57,7 +58,8 @@ Use matches method above with `mode` set to `Arena`
 
 *Arena Entry*
 ```
-curl -X POST -H "Content-Type: application/json" -d '{"class": "Mage", "oppclass": "Druid","result": "Draw" ,"coin":"false", "rank":1, "mode": "Casual", "oppname":"MubaMu22ba", "notes":"Schooling"}' localhost:3000/api/v1/matches/new?userkey=sercret
+curl -X POST -H "Content-Type: application/json" -d '{"class": "Mage", "oppclass": "Druid","result": "Draw" ,"coin":"false", "rank":1, "mode": "Casual", "oppname":"MubaMu22ba", "notes":"Schooling"}'
+localhost:3000/api/v1/matches/new?userkey=sercret
 ```
 
 ### Constructed
@@ -70,7 +72,8 @@ Use matches method above with `mode` set to `Casual` or `Ranked`
 
 *Activate/Deactivate Deck*
 ```
-curl -X POST -H "Content-Type: application/json" -d '{"deck_id": 1652}' http://localhost:3000/api/v1/decks/activate?userkey=secret
+curl -X POST -H "Content-Type: application/json" -d '{"deck_id": 1652}' 
+http://localhost:3000/api/v1/decks/activate?userkey=secret
 ```
 Note that the deck id must belong to the user or an error will occur
 
@@ -81,7 +84,11 @@ http://localhost:3000/api/v1/decks/show?userkey=secret
 
 *Delete Deck(s)*
 ```
-curl -X POST -H "Content-Type: application/json" -d '{"deck_id": [ids]}' http://localhost:3000/api/v1/decks/delete?userkey=secret
+curl -X POST -H "Content-Type: application/json" -d '{"deck_id": [ids]}' 
+http://localhost:3000/api/v1/decks/delete?userkey=secret
+```
+**Note that the deck ids MUST be an array doesn't matter if it's one id or more than one. Also the decks must belong to the user with the userkey**
+
 ### Cards
 
 *Show All Cards*
