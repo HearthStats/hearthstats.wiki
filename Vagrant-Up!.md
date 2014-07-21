@@ -8,8 +8,9 @@ We recently added Vagrant support and this is a quick walkthrough on how to get 
 
 ## Install gems
 _Need to automate this_
+
 1. ```apt-get update```
-2.```sudo apt-get install libcurl4-openssl-dev```
+2. ```sudo apt-get install libcurl4-openssl-dev```
 3. ```sudo apt-get install libmysql-ruby libmysqlclient-dev```
-4.```sudo apt-get install imagemagick libmagickwand-dev```
+4. ```sudo apt-get install imagemagick libmagickwand-dev```
 5. Bundle
