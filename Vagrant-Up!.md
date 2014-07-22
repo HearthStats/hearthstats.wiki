@@ -8,9 +8,7 @@ We recently added Vagrant support and this is a quick walkthrough on how to get 
 
 ## Setup Rails
 1. ```Bundle```
-2. ```rake db:create```
-3. ```rake db:migrate```
-4. ```rake db:seed```
+2. ```rake db:create db:migrate db:seed```
 
 **Done!**
 
