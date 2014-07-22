@@ -13,3 +13,5 @@ We recently added Vagrant support and this is a quick walkthrough on how to get 
 4. ```rake db:seed```
 
 **Done!**
+
+To learn more about Vagrant, check out their [documentation](https://docs.vagrantup.com/v2/)
