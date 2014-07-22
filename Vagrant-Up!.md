@@ -6,16 +6,10 @@ We recently added Vagrant support and this is a quick walkthrough on how to get 
 3. SSH into the VM by typing ``` vagrant ssh```
 4. Cd into ```/vagrant```
 
-## Install gems
-_Need to automate this_
+## Setup Rails
+1. ```Bundle```
+2. ```rake db:create```
+3. ```rake db:migrate```
+4. ```rake db:seed```
 
-1. ```apt-get update```
-2. ```sudo apt-get install libcurl4-openssl-dev```
-3. ```sudo apt-get install libmysql-ruby libmysqlclient-dev```
-4. ```sudo apt-get install imagemagick libmagickwand-dev```
-5. Bundle
-
-## DB Setup
-
-1. ```rake db:create```
-2. ```rake db:migrate```
+**Done!**
