@@ -14,3 +14,8 @@ _Need to automate this_
 3. ```sudo apt-get install libmysql-ruby libmysqlclient-dev```
 4. ```sudo apt-get install imagemagick libmagickwand-dev```
 5. Bundle
+
+## DB Setup
+
+1. ```rake db:create```
+2. ```rake db:migrate```
