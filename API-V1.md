@@ -2,7 +2,8 @@ The HearthStats API
 
 *Response*
 ```json
-{"status":"success",
+{
+"status":"success",
 "data":{
         "complete":false,"created_at":"2014-01-25T19:15:53Z",
         "dust":0,
