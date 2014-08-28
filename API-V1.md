@@ -95,7 +95,7 @@ http://localhost:3000/api/v1/decks/delete?userkey=secret
 curl -X POST -H "Content-Type: application/json" -d '{"deck": {"klass_id": 1, "name": "pro2"}, "deck_text": "2 Savannah Highmane\r\n2 Hunter\u0027s Mark\r\n2 Freezing Trap\r\n1 Tracking\r\n2 Houndmaster\r\n1 Explosive Trap\r\n2 Eaglehorn Bow\r\n2 Loot Hoarder\r\n2 Kill Command\r\n2 Leper Gnome\r\n2 Animal Companion\r\n2 Flare\r\n2 Undertaker\r\n2 Webspinner\r\n2 Mad Scientist\r\n2 Haunted Creeper"}' http://localhost:3000/api/v1/decks/create?userkey=secret
 ```
 This looks very messy but that's due to all the new lines. The basic structure for creating a new deck looks likes this:
-```
+```json
 {
   "deck": { "klass_id": id, "name": name, "notes": notes },
   "deck_text": deck_string
