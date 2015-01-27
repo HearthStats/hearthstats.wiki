@@ -12,8 +12,9 @@ We recently added Vagrant support, here's a quick walk through on how to get sta
 
 ## Setup Rails
 1. If you are prompted to install ruby - follow the prompt's instructions and do so accordingly.
-1. Next type in ```bundle```.
-2. ```rake db:create db:migrate db:seed```.
+2. cd into ```/vagrant``` then type ```gem install bundler```
+3. Next type in ```bundle```.
+4. ```rake db:create db:migrate db:seed```.
 
 **Done!**
 
