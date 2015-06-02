@@ -1,5 +1,4 @@
 The purpose of V3 was to make the API more restful and remove some methods for the HearthStats Companion
-## Index
 
 ### User
 
