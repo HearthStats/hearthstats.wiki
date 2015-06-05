@@ -25,7 +25,7 @@ The purpose of V3 was to make the API more restful and remove some methods for t
 | ---- | --------------- |
 | GET /decks | Returns all decks that belongs to the user  |
 | POST /decks | Create a new deck  |
-| POST /decks/:id | Edit a deck  |
+| POST /decks/edit | Edit a deck  |
 | DELETE /decks/:id | Deletes the deck  |
 | POST /decks/multi_create | Create multiple decks from one request |
 | POST /decks/after_date | Returns all decks that belongs to a user after a date  |
