@@ -1,3 +1,5 @@
+# THE BOX IS NO LONGER AVAILABLE!
+
 We recently added Vagrant support, here's a quick walk through on how to get started.
 
 ## Installing Vagrant
